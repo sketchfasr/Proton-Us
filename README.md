@@ -24,7 +24,6 @@ Proton Us includes a selection of built in mods that users can manage from the *
 | Ban 480 Optimized | The legacy player account ban mod|
 | Ban 1400 | The newer and more powerful player account ban mod|
 | Too Many Commands | Adds a large number of host and non-host commands to the game. Allows even vanilla player to become a hacker|
-| Ok Menu | Contains the most powerful and game breaking exploits |
 
 Some mods may have compatibility issues when used together. Check the warnings in app to learn more.
 ## FAQ
