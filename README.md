@@ -79,6 +79,24 @@ Do note that only the latest session's logs are saved in the app's memory.
 
 Every useful report helps make future versions more stable.
 
+### What is the difference between original and pre seeded version?
+
+**Pre seeded APK**
+
+The pre seeded APK already contains a prepared BepInEx runtime archive inside the application, hence resulting in a larger app size
+
+- When to use: Use this version if the original keeps crashing on the loading screen
+
+The pre-seeded version is not a different edition of Proton Us and does not provide different mod features, it only includes more of the runtime setup inside the APK.
+
+**Non pre seeded(Original) APK**
+
+The non pre seeded APK does not come with already prepared BepInEx runtime files, Hence resulting in a smaller app size
+
+- When to use Non pre seeded: Try this version first. If the game crashes without any mods while the app shows the loading screen, use the pre seeded version.
+
+The first launch can take longer because Proton Us must prepare the BepInEx runtime locally
+
 ## Credits
 
 ### BepInEx
